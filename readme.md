@@ -103,13 +103,49 @@ RESTful backend services in **ASP.NET Core Web API** with Entity Framework and *
 </tr>
 </table>
 
-### ⚙️ Under the hood — how ColdEmailAgent works
+### ⚙️ Under the hood — pick a project to see how it works
 
+<details open>
+<summary><b>📬 ColdEmailAgent</b> — autonomous AI outreach pipeline</summary>
+<br/>
 <p align="center">
   <a href="https://github.com/shivam24-2000/ColdEmailAgent">
     <img src="./assets/architecture.svg" alt="Animated architecture diagram of ColdEmailAgent: React dashboard, FastAPI backend, lead discovery, Claude LLM, Gmail OAuth and Supabase" width="100%" />
   </a>
 </p>
+</details>
+
+<details>
+<summary><b>🧠 NexCode AI</b> — AI technical interview platform</summary>
+<br/>
+<p align="center">
+  <a href="https://github.com/shivam24-2000/AI-Powered-Coding-Interview-Preparation-Platform-with-Real-Time-Code-Analysis">
+    <img src="./assets/architecture-nexcode.svg" alt="Animated architecture diagram of NexCode AI: interview workspace, interview API, code analysis, voice and video, LLM interviewer and session store" width="100%" />
+  </a>
+</p>
+</details>
+
+<details>
+<summary><b>🛒 SmartCart</b> — real-time grocery price comparison</summary>
+<br/>
+<p align="center">
+  <a href="https://github.com/shivam24-2000/smart-cart">
+    <img src="./assets/architecture-smartcart.svg" alt="Animated architecture diagram of SmartCart: mobile app, pricing API, Playwright scrapers, Supabase auth, split-cart optimizer and PostgreSQL" width="100%" />
+  </a>
+</p>
+</details>
+
+<details>
+<summary><b>🎬 Movies Backend + JWT Auth</b> — ASP.NET Core Web API</summary>
+<br/>
+<p align="center">
+  <a href="https://github.com/shivam24-2000/Movies_Backend_Services">
+    <img src="./assets/architecture-movies.svg" alt="Animated architecture diagram of Movies Backend: API clients, ASP.NET Core Web API, JWT auth, role-based access, service layer and Entity Framework Core" width="100%" />
+  </a>
+</p>
+</details>
+
+<sub>👆 Click a project to expand its live architecture diagram.</sub>
 
 <details>
 <summary><b>🔬 More projects — Machine Learning & Computer Vision</b></summary>
